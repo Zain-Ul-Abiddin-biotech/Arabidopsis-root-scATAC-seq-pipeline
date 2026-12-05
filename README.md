@@ -25,9 +25,8 @@ different sample you change **one line**. The worked example throughout is **Con
 6. [Step-by-Step Walkthrough: Methods & Results](#6-step-by-step-walkthrough-methods--results)
 7. [Interactive Shiny App — User Guide](#7-interactive-shiny-app--user-guide)
 8. [How to Adapt This Pipeline for Your Own Data](#8-how-to-adapt-this-pipeline-for-your-own-data)
-9. [A Note on Plant vs Mammalian QC Targets](#9-a-note-on-plant-vs-mammalian-qc-targets)
-10. [Common Errors & Fixes](#10-common-errors--fixes)
-11. [Further Reading & References](#11-further-reading--references)
+9. [Common Errors & Fixes](#10-common-errors--fixes)
+10. [Further Reading & References](#11-further-reading--references)
 
 ---
 
