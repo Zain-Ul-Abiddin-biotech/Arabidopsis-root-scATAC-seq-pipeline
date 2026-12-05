@@ -1,0 +1,16 @@
+*.sra
+*.fastq
+*.fastq.gz
+*_fragments.tsv
+*_fragments.tsv.gz
+*_fragments.tsv.gz.tbi
+*.bam
+*.bai
+*.rds
+*.h5ad
+*.chromap.index
+star_*/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
