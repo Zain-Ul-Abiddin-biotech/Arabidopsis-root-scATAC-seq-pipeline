@@ -340,26 +340,11 @@ transferred `cell_type` column.
 
 ---
 
-## 9. A Note on Plant vs Mammalian QC Targets
 
-**This matters, so read it before judging the QC.** The default QC thresholds everyone quotes
-(ENCODE: TSS enrichment > 5–7, FRiP > 0.2–0.3, >70 % retention) were set on the **human/mouse**
-genome. Arabidopsis has a **compact ~119 Mb genome** with a very different promoter/gene density,
-so those numbers do not transfer.
-
-For this 119 Mb plant genome, **TSS enrichment ≈ 1.0–1.3** and **FRiP ≈ 8–15 %** are *healthy*,
-not failing. Step 5 therefore uses **plant-calibrated targets** (TSS_MIN 1.0, FRIP_MIN 0.05,
-NS_MAX 1.5).
-
-> ⚠️ The shipped `example_QC_report_Control1.md` was produced by an **earlier version of the
-> report generator that still printed the mammalian verdict logic**, so it shows "✗ FAIL" for
-> retention and TSS. By the plant-calibrated standard above, Control1's median TSS of **1.17**,
-> nucleosome signal of **0.83**, and 2,361 retained nuclei are acceptable. Treat the raw report's
-> numbers as correct and its mammalian pass/fail verdict as superseded by §9.
 
 ---
 
-## 10. Common Errors & Fixes
+## 9. Common Errors & Fixes
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
@@ -372,7 +357,7 @@ NS_MAX 1.5).
 
 ---
 
-## 11. Further Reading & References
+## 10. Further Reading & References
 
 - **Source study:** Liu et al. (2024), single-cell multiome of the *Arabidopsis* root under
   osmotic/drought stress. GEO **GSE235494** (ATAC) / **GSE235495** (RNA).
